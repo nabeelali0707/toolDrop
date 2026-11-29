@@ -20,7 +20,7 @@
     "@tooldrop/mcp": "workspace:*",
     "bullmq": "6.3.15",
     "fastify": "^5.12.8",
-    "ioredis": "6.0.0"
+    "ioredis": "6.1.0"
   },
   "devDependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
